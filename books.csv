@@ -1,0 +1,4 @@
+book_id,title,author,total,available
+B001,Python Crash Course,Eric Matthes,3,2
+B002,Clean Code,Robert C. Martin,2,2
+B003,Pride and Prejudice,Jane Austen,1,1
